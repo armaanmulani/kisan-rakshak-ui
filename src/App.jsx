@@ -1240,7 +1240,11 @@ export default function App() {
     <div
       style={{
         display: 'flex',
+        width: '100vw',
         height: '100vh',
+        margin: 0,
+        padding: 0,
+        overflow: 'hidden',
         background: C.bg,
         fontFamily: "'IBM Plex Sans', sans-serif",
         color: C.hi,
@@ -1248,11 +1252,43 @@ export default function App() {
     >
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
-        @keyframes kr-ping { 75%,100% { transform: scale(2.4); opacity: 0; } }
-        * { box-sizing: border-box; }
-        ::-webkit-scrollbar { width: 8px; height: 8px; }
-        ::-webkit-scrollbar-thumb { background: ${C.line}; border-radius: 4px; }
-        button { font-family: inherit; }
+      
+        html,
+        body,
+        #root {
+          margin: 0;
+          padding: 0;
+          width: 100%;
+          height: 100%;
+          background: ${C.bg};
+        }
+      
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+      
+        @keyframes kr-ping {
+          75%,100% {
+            transform: scale(2.4);
+            opacity: 0;
+          }
+        }
+      
+        ::-webkit-scrollbar {
+          width: 8px;
+          height: 8px;
+        }
+      
+        ::-webkit-scrollbar-thumb {
+          background: ${C.line};
+          border-radius: 4px;
+        }
+      
+        button {
+          font-family: inherit;
+        }
       `}</style>
 
       {/* Sidebar */}
